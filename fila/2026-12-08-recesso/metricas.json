@@ -35,12 +35,21 @@
       "saved": 0,
       "shares": 0,
       "total_interactions": 2
+    },
+    "4": {
+      "reach": 8,
+      "views": 25,
+      "likes": 2,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0,
+      "total_interactions": 2
     }
   },
   "tipo": "CAROUSEL_ALBUM",
   "ultimo": {
-    "reach": 6,
-    "views": 23,
+    "reach": 8,
+    "views": 25,
     "likes": 2,
     "comments": 0,
     "saved": 0,
